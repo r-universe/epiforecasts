@@ -39,7 +39,7 @@
 [submodule "forecastbaselines"]
 	path = forecastbaselines
 	url = https://github.com/epiforecasts/forecastbaselines
-	branch = v0.1.0
+	branch = v0.2.0
 [submodule "idbrms"]
 	path = idbrms
 	url = https://github.com/epiforecasts/idbrms
